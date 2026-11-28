@@ -116,6 +116,9 @@ jobs:
           cd ${{ github.workspace }} && cd ..
           git clone https://github.com/cnadler86/micropython-camera-API.git
           git clone https://github.com/cnadler86/mp_jpeg.git
+          rm -rf ${{ env.ESP_IDF_DIR }}/components/esp32-camera
+          git clone https://github.com/cnadler86/esp32-camera.git ${{ env.ESP_IDF_DIR }}/components/esp32-camera
+          git -C ${{ env.ESP_IDF_DIR }}/components/esp32-camera checkout 32a7654a2477a0ce56bbae50a5548ebe48e22f71
           
           cd ${{ github.workspace }}/boards/
           
