@@ -106,4 +106,4 @@ target_compile_definitions(usermod_mp_esp_dl INTERFACE
 
 target_link_libraries(usermod INTERFACE usermod_mp_esp_dl)
 
-micropython_gather_target_properties(usermod_mp_esp_dl)
+micropy_gather_target_properties(usermod_mp_esp_dl)
